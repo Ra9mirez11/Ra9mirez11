@@ -59,4 +59,4 @@ Web3 Security Researcher, Fullstack Web3 Developer & AI Systems Builder. Special
 - **LinkedIn**: [Štefan Bohumel](https://www.linkedin.com/in/štefan-bohumel-480865219)
 - **Contra Portfolio**: [contra.com/stefan_bohumel](https://contra.com/stefan_bohumel_6aml7jz0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=stefan_bohumel_6aml7jz0)
 - **GitHub**: [@Ra9mirez11](https://github.com/Ra9mirez11)
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="da311021-564b-4e1c-ae21-c130adf29559" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+  
